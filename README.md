@@ -1,4 +1,4 @@
-# MonadFLIP
+# DealHound
 
 **Post a price, get it beaten, pay for the savings — on-chain, in under a second.**
 
